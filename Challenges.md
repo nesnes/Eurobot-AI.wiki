@@ -1,5 +1,3 @@
-## Challenges
-
 To have great level of performances, the robots should solve the following challenges:
 
 - **Displacement [MECA+SOFT]:** Might seem obvious, good displacement capabilities are key to move the precious actuators to the things that need manipulation. If displacement is not reliable, there will be no usage of the other robot capabilities.
