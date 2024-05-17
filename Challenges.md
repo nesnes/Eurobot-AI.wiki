@@ -12,7 +12,7 @@ If the software people are resolving other issues than the challenges above, thi
 Some other topics might seem like important challenges but are not:
 - **Actuation**: Great actuators are often extremely simple. Best actuators combine large tolerances and reliable manipulations. Without actuators, a robot can often still perform a lot of task thanks to its displacement capabilities and minor mechanical hacks, so actuators should not be a priority.
 
-### Displacement
+## Displacement
 The type of displacement dictates a lot of things from the number of motor to buy to the type of actions the robot will be able to do. It is very important to understand the implications of each solution.
  - **Differential:** Those robots have two wheels/motors, often centered (recommended), allowing them move in straight line, turn on themselves, and (in rare cases) follow some curves. This is the most common displacement type due to the *apparent* simplicity and historical reasons.
  - **Omnidirectionnal:** Those robots have between 3 and 4 wheels/motors and exists in different configurations (holonomic, meccanum, etc.). They allow a full range of motion, meaning that they can turn of themselves while moving in any direction. This is a rapidly growing type of displacement among robots of the event.
