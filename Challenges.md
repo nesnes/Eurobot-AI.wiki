@@ -19,6 +19,10 @@ The type of displacement dictates a lot of things from the number of motor to bu
 
  *Other type of displacement exist, and have been seen at the competition, but are whether too complex or too unpractical to be listed here as a potential recommendation.*
 
+| Differential (RCVA) | Differential (MiAM Robotique) | Meccanum (Mars Attack) | Holonomic (Karibous) | Holonomic (Hololutek) | Holonomic (TDS Team 72) |
+| -- | -- | -- | -- | -- | -- |
+| ![RCVA2024](https://github.com/nesnes/Eurobot-AI/assets/9192862/32ade3ab-bc1f-4dba-80f3-b0b691a2ddda) | ![MIAM2024](https://github.com/nesnes/Eurobot-AI/assets/9192862/0093789a-e050-495a-9ed3-cdef4ddc2fb9) | ![MARSATTACK2024](https://github.com/nesnes/Eurobot-AI/assets/9192862/fbe3e1c4-a986-47ae-a5b2-aec6e9e5d979) | ![KARIBOUS2024](https://github.com/nesnes/Eurobot-AI/assets/9192862/05a856df-8e63-42fa-a0de-c7e80a38ebd4) | ![HOLOLUTEK2024](https://github.com/nesnes/Eurobot-AI/assets/9192862/af0b6af1-893a-4879-b871-b30b2f6a595b) | ![TDSTEAM722024](https://github.com/nesnes/Eurobot-AI/assets/9192862/55004147-3656-4fc9-ac03-d2c151258c15) |
+
 | Criteria | Differential | Omnidirectional |
 | -- | -- | -- |
 | Displacement speed | Acceleration and peak speed are high, but some time is lost maneuvering | Acceleration and peak speed are often a bit lower, but this is more than compensated by their lack of maneuvering needs |
@@ -27,8 +31,3 @@ The type of displacement dictates a lot of things from the number of motor to bu
 | Motorisation type  | Compatible with with DC, Stepper, and Brushless motors | Compatible with Stepper and Brushless motors. (DC are technically usable but not recommended as they can be harder to control at low speed) |
 | Electronic complexity | Simple, but gets more complicated when using encoders (and you'll need encoders in the end) | Simple with stepper motors, but choosing a brushless motorization will increase the complexity |
 | Software complexity | Motor control in simple. But controlling the robot position / orientation is more complicated (as both cannot be corrected independently)  | Thought to be more complex, but this is actually very simple, and we would say it is the simplest type of displacement to implement. Position and rotation can be corrected at the same time, with basic regulation. The formulas to know how fast a wheel should turn are [super simple](http://sitecv.free.fr/holonome/holonome.htm). |
-
-
-| Differential (RCVA) | Differential (MiAM Robotique) | Meccanum (Mars Attack) | Holonomic (Karibous) | Holonomic (Hololutek) | Holonomic (TDS Team 72) |
-| -- | -- | -- | -- | -- | -- |
-| ![RCVA](assets/RCVA2024.png) | ![MiAM](assets/MIAM2024.png) | ![MARSATTACK](assets/MARSATTACK2024.png) | ![Karibou](assets/KARIBOUS2024.png) | ![Hololutek](assets/HOLOLUTEK2024.png) | ![TDSTEAM72](assets/TDSTEAM722024.png) |
