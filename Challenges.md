@@ -13,3 +13,24 @@ If the software people are resolving other issues than the challenges above, thi
 
 Some other topics might seem like important challenges but are not:
 - **Actuation**: Great actuators are often extremely simple. Best actuators combine large tolerances and reliable manipulations. Without actuators, a robot can often still perform a lot of task thanks to its displacement capabilities and minor mechanical hacks, so actuators should not be a priority.
+
+### Displacement
+The type of displacement dictates a lot of things from the number of motor to buy to the type of actions the robot will be able to do. It is very important to understand the implications of each solution.
+ - **Differential:** Those robots have two wheels/motors, often centered (recommended), allowing them move in straight line, turn on themselves, and (in rare cases) follow some curves. This is the most common displacement type due to the *apparent* simplicity and historical reasons.
+ - **Omnidirectionnal:** Those robots have between 3 and 4 wheels/motors and exists in different configurations (holonomic, meccanum, etc.). They allow a full range of motion, meaning that they can turn of themselves while moving in any direction. This is a rapidly growing type of displacement among robots of the event.
+
+ *Other type of displacement exist, and have been seen at the competition, but are whether too complex or too unpractical to be listed here as a potential recommendation.*
+
+| Criteria | Differential | Omnidirectional |
+| -- | -- | -- |
+| Displacement speed | Acceleration and peak speed are high, but some time is lost maneuvering | Acceleration and peak speed are often a bit lower, but this is more than compensated by their lack of maneuvering needs |
+| Agility | Some movements, especially close to the borders, are complex to do reliably. In reality, curves are often too complex for teams to implement them | They are the most agile, being able to do any movement anywhere on the table, in any orientation |
+| Mechanical complexity | With only two motor/wheel, they are, in a way, simpler to build. But to reach reasonable performances, they'll require two additional encoder wheel that must be precisely aligned with the driving wheel while moving freely vertically to keep floor contact. | Starting at 3 motors, the complexity is low as less precision and no additional wheel are required. |
+| Motorisation type  | Compatible with with DC, Stepper, and Brushless motors | Compatible with Stepper and Brushless motors. (DC are technically usable but not recommended as they can be harder to control at low speed) |
+| Electronic complexity | Simple, but gets more complicated when using encoders (and you'll need encoders in the end) | Simple with stepper motors, but choosing a brushless motorization will increase the complexity |
+| Software complexity | Motor control in simple. But controlling the robot position / orientation is more complicated (as both cannot be corrected independently)  | Thought to be more complex, but this is actually very simple, and we would say it is the simplest type of displacement to implement. Position and rotation can be corrected at the same time, with basic regulation. The formulas to know how fast a wheel should turn are [super simple](http://sitecv.free.fr/holonome/holonome.htm). |
+
+
+| Differential (RCVA) | Differential (MiAM Robotique) | Meccanum (Mars Attack) | Holonomic (Karibous) | Holonomic (Hololutek) | Holonomic (TDS Team 72) |
+| -- | -- | -- | -- | -- | -- |
+| ![RCVA](assets/RCVA2024.png) | ![MiAM](assets/MIAM2024.png) | ![MARSATTACK](assets/MARSATTACK2024.png) | ![Karibou](assets/KARIBOUS2024.png) | ![Hololutek](assets/HOLOLUTEK2024.png) | ![TDSTEAM72](assets/TDSTEAM722024.png) |
