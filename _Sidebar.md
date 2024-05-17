@@ -1,3 +1,3 @@
-- [Home](/home)
-- Displacement
-- Actuation
+- [Home](/nesnes/Eurobot-AI/wiki)
+- [Displacement](/nesnes/Eurobot-AI/wiki)
+- [Actuation](/nesnes/Eurobot-AI/wiki)
