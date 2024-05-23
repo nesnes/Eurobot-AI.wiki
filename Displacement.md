@@ -1,5 +1,5 @@
 The type of displacement dictates a lot of things from the number of motor to buy to the type of actions the robot will be able to do. It is very important to understand the implications of each solution.
- - **Differential:** Those robots have two wheels/motors, often centered (recommended), allowing them move in straight line, turn on themselves, and (in rare cases) follow some curves. This is the most common displacement type due to the *apparent* simplicity and historical reasons.
+ - **Differential:** Those robots have two wheels/motors, often centered (recommended), allowing them to move in straight line, turn on themselves, and (in rare cases) follow some curves. This is the most common displacement type due to its *apparent* simplicity and historical reasons.
  - **Omnidirectionnal:** Those robots have between 3 and 4 wheels/motors and exists in different configurations (holonomic, meccanum, etc.). They allow a full range of motion, meaning that they can turn of themselves while moving in any direction. This is a rapidly growing type of displacement among robots of the event.
 
  *Other type of displacement exist, and have been seen at the competition, but are whether too complex or too unpractical to be listed here as a potential recommendation.*
